@@ -15,4 +15,4 @@ The rear camera and live mirrors are pending. The release ZIP includes the mod s
 
 ## Credits
 
-FS Miner and CYSG created the [FS25 source vehicle](https://mod-network.com/en/fs25-mods/detail/104394/volvo-ec530el-amp-ec950el-v1000). XYZ STUDIO develops [Groundwork Simulator](https://store.steampowered.com/app/5306540/Groundwork_Simulator/).
+The EC530EL model was ported from Farming Simulator 25 to Groundwork Simulator. Mod Network credits FS Miner and CYSG for the original Volvo EC530EL & EC950EL v1.0.0.0 release. [Original Farming Simulator 25 mod](https://mod-network.com/en/fs25-mods/detail/104394/volvo-ec530el-amp-ec950el-v1000) XYZ STUDIO develops [Groundwork Simulator](https://store.steampowered.com/app/5306540/Groundwork_Simulator/).
