@@ -1,17 +1,33 @@
-# Volvo EC530EL for Groundwork Simulator
+# Volvo EC530EL
 
-A single-player preview for Windows Steam Groundwork Simulator 0.1.4.10. The EC530EL includes the refitted original Volvo lift hardware, ISO joystick controls and the cab Dig Assist controls. The included Creative grading yard uses its own save profile.
+Use this tracked excavator to cut a level trench or finish a pad. Dig Assist remembers the height of the cutting edge and the bucket angle, so you can concentrate on drawing the stick towards you.
 
-## Install
+![EC530EL cab with the Dig Assist readout at the bottom right of the windscreen](volvo-ec530el-cab.jpg)
 
-1. Install Python 3.11 or later and launch the stock game once.
-2. Download and extract the complete EC530EL ZIP from [GitHub Releases](../../releases). Keep its files together.
-3. Run `Install EC530EL.cmd`. For a custom Steam library, run `py -3 install.py --game "D:\SteamLibrary\steamapps\common\Groundwork Simulator"`.
-4. Open `Open Grading Yard.cmd` in the directory the installer prints.
+## Install on Windows
 
-The installer checks the stock executable and builds a separate runtime using your local Steam installation. Use Ctrl+M to open Dig Assist and Ctrl+R to recall the working angle.
+Use the [latest launcher](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest) with Steam Groundwork Simulator 0.1.4.10. Select **Volvo EC530EL** in **GitHub mods** or [download the package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest/download/volvo-ec530el.gwsvehicle) and choose **Install from file**. Install the launcher update as well to pick up changes to the vehicle controls and sound.
 
-The rear camera and live mirrors are pending. The release ZIP includes the mod source, installer and credits.
+## Get in the cab
+
+Enable **Volvo EC530EL** in **Play → Session mods** and choose **Play solo**. Open **Field Journal → Machine Dealer → Machines & Equipment**, order the EC530EL and press **Tab** after delivery. Press **C** to change view.
+
+**V** switches between travel and digging. In digging mode, **W/S** extend and retract the stick, **A/D** slew left and right, **I/K** lower and raise the boom, and **J/L** curl and empty the bucket. Press **F2** to check your bindings. For twin joysticks, use the game's ISO excavator layout.
+
+## Make a level pass
+
+1. Lower the bucket until the edge is at the depth you want. Set the cutting angle with **J/L**.
+2. Press **Ctrl+M**, choose **Set grade**, then close the panel with **Esc** or **Ctrl+M**. This saves both height and angle and switches on the assist.
+3. Draw the stick in with **S**. Watch for **Grade Hold**. If you see **Reach Limit**, bring the stick back into range or reposition the tracks.
+4. After tipping the load, hold **Ctrl+R** to return to the saved angle. To change the angle without losing the grade, open the panel and choose **Save bucket angle**.
+
+The EC530EL shares the EC950EL's recorded engine sound, played slightly faster. Listen for the change from idle as you lift, slew or travel. Update the launcher as well as the vehicle to pick up engine sound changes.
+
+FS Miner and CYSG made the original Farming Simulator 25 model. [Model credits](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/CREDITS.md)
+
+[All mod guides](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/README.md) · [Launcher setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md) · [Project home](https://github.com/DA-AshleyJ/groundwork-mod-launcher)
+
+The [original standalone grading yard](https://github.com/DA-AshleyJ/groundwork-volvo-ec530el/releases) uses a separate save profile. Use the Windows launcher for the shared fleet.
 
 ## Credits
 
